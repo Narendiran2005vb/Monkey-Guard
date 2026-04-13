@@ -22,7 +22,7 @@ This project focuses on providing a **low-cost, scalable, and autonomous wildlif
 
 # System Architecture
 
-![System Architecture](docs/system_architecture.png)
+![System Architecture](images/components.jpeg)
 
 The system consists of the following components:
 
@@ -159,8 +159,7 @@ ECE Student
 ### Interests:
 - AI & Machine Learning  
 - Embedded Systems  
-- Computer Vision  
-- Digital System Design  
+- Digital Signal Processing
 
 ---
 

@@ -1,7 +1,7 @@
 # Repo-specific GitIgnore ----------------------------------------------------------------------------------------------
-*.jpg
-*.jpeg
-*.png
+!*.jpg
+!*.jpeg
+!*.png
 *.bmp
 *.tif
 *.tiff
@@ -13,7 +13,7 @@
 *.TIF
 *.TIFF
 *.HEIC
-*.mp4
+
 *.mov
 *.MOV
 *.avi
@@ -22,9 +22,9 @@
 *.cfg
 !setup.cfg
 !cfg/yolov3*.cfg
-
+!images/*
 storage.googleapis.com
-runs/*
+!runs/*
 data/images/*
 !data/*.yaml
 !data/hyps
@@ -47,8 +47,8 @@ VOC/
 !targets*.mat
 
 # Neural Network weights -----------------------------------------------------------------------------------------------
-*.weights
-*.pt
+!*.weights
+!*.pt
 *.pb
 *.onnx
 *.engine
